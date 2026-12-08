@@ -28,5 +28,9 @@ public class StrukBelanja {
         int subtotal2 = harga2 * jumlah2;
         int subtotal3 = harga3 * jumlah3;
         int totalBelanja = subtotal1 + subtotal2 + subtotal3;
+
+        System.out.print("Uang dibayar    : ");
+        int uangDibayar = Integer.parseInt(input.nextLine());
+        int kembalian = uangDibayar - totalBelanja;
     }
 }
